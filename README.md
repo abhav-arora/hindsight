@@ -21,6 +21,8 @@
 
 ## What is Hindsight?
 
+**Try this fork's [Repo Radar walkthrough](cookbook/repo-radar/README.md)** to save GitHub repos, recall why you bookmarked them, and turn your shortlist into project ideas. Includes a Python CLI and setup instructions in Hindi.
+
 Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember.
 
 <video src="https://github.com/user-attachments/assets/48eb6efa-01b9-48eb-8ca4-8ef27ead2059" controls></video>
